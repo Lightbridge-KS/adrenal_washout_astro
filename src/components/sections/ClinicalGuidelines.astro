@@ -1,0 +1,231 @@
+---
+/**
+ * Clinical Guidelines Section - Interpretation guidelines and management recommendations
+ */
+---
+
+<section class="py-16 lg:py-20 bg-white">
+  <div class="container mx-auto px-4">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-8 text-center">
+        Clinical Guidelines & Interpretation
+      </h2>
+
+      <!-- Interpretation Algorithm -->
+      <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl p-8 mb-12">
+        <h3 class="text-2xl font-bold text-gray-900 mb-6">Interpretation Algorithm</h3>
+
+        <div class="bg-white rounded-lg shadow-md p-6">
+          <div class="space-y-6">
+            <!-- Step 1 -->
+            <div class="flex items-start">
+              <div class="flex-shrink-0 w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold">
+                1
+              </div>
+              <div class="ml-4 flex-1">
+                <p class="font-semibold text-gray-900 mb-2">Check Non-contrast CT</p>
+                <div class="bg-gray-50 rounded-lg p-4">
+                  <p class="text-gray-700">
+                    <span class="font-medium">HU ≤10:</span> Benign lipid-rich adenoma - No further evaluation needed
+                  </p>
+                  <p class="text-gray-700 mt-2">
+                    <span class="font-medium">HU >10:</span> Proceed to washout analysis
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="flex items-start">
+              <div class="flex-shrink-0 w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold">
+                2
+              </div>
+              <div class="ml-4 flex-1">
+                <p class="font-semibold text-gray-900 mb-2">Calculate Washout</p>
+                <div class="bg-gray-50 rounded-lg p-4">
+                  <p class="text-gray-700">
+                    <span class="font-medium">With non-contrast:</span> Use APW (threshold >60%)
+                  </p>
+                  <p class="text-gray-700 mt-2">
+                    <span class="font-medium">Without non-contrast:</span> Use RPW (threshold >40%)
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="flex items-start">
+              <div class="flex-shrink-0 w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold">
+                3
+              </div>
+              <div class="ml-4 flex-1">
+                <p class="font-semibold text-gray-900 mb-2">Interpret Results</p>
+                <div class="space-y-3">
+                  <div class="bg-green-50 border border-green-200 rounded-lg p-4">
+                    <p class="text-green-900">
+                      <span class="font-medium">Above threshold:</span> Consistent with benign adenoma
+                    </p>
+                  </div>
+                  <div class="bg-amber-50 border border-amber-200 rounded-lg p-4">
+                    <p class="text-amber-900">
+                      <span class="font-medium">Below threshold:</span> Indeterminate - Consider MRI, follow-up, or biopsy
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Management Recommendations -->
+      <div class="grid lg:grid-cols-2 gap-8 mb-12">
+        <div class="bg-white rounded-xl shadow-lg p-6">
+          <h3 class="text-xl font-bold text-gray-900 mb-4">
+            Benign Adenoma (Positive Washout)
+          </h3>
+          <div class="space-y-3">
+            <div class="flex items-start">
+              <svg class="w-5 h-5 text-green-500 mt-1 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+              </svg>
+              <p class="text-gray-700">No further imaging needed for characterization</p>
+            </div>
+            <div class="flex items-start">
+              <svg class="w-5 h-5 text-green-500 mt-1 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+              </svg>
+              <p class="text-gray-700">Assess for hormonal function if clinically indicated</p>
+            </div>
+            <div class="flex items-start">
+              <svg class="w-5 h-5 text-green-500 mt-1 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+              </svg>
+              <p class="text-gray-700">Follow-up only if >3 cm or functioning</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-lg p-6">
+          <h3 class="text-xl font-bold text-gray-900 mb-4">
+            Indeterminate (Negative Washout)
+          </h3>
+          <div class="space-y-3">
+            <div class="flex items-start">
+              <svg class="w-5 h-5 text-amber-500 mt-1 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"></path>
+              </svg>
+              <p class="text-gray-700">Consider MRI with chemical shift imaging</p>
+            </div>
+            <div class="flex items-start">
+              <svg class="w-5 h-5 text-amber-500 mt-1 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"></path>
+              </svg>
+              <p class="text-gray-700">PET/CT may help exclude metastases</p>
+            </div>
+            <div class="flex items-start">
+              <svg class="w-5 h-5 text-amber-500 mt-1 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"></path>
+              </svg>
+              <p class="text-gray-700">Follow-up CT in 6-12 months or biopsy if high suspicion</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pitfalls and Limitations -->
+      <div class="bg-red-50 rounded-xl p-8 mb-12">
+        <h3 class="text-2xl font-bold text-red-900 mb-6">Pitfalls & Limitations</h3>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <div>
+            <h4 class="font-semibold text-red-800 mb-3">False Positives (Mimics Adenoma)</h4>
+            <ul class="space-y-2">
+              <li class="flex items-start">
+                <span class="text-red-600 mr-2">•</span>
+                <span class="text-gray-700">Some pheochromocytomas (10-40%)</span>
+              </li>
+              <li class="flex items-start">
+                <span class="text-red-600 mr-2">•</span>
+                <span class="text-gray-700">Hepatocellular carcinoma metastases</span>
+              </li>
+              <li class="flex items-start">
+                <span class="text-red-600 mr-2">•</span>
+                <span class="text-gray-700">Clear cell renal cell carcinoma metastases</span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-semibold text-red-800 mb-3">False Negatives (Missed Adenoma)</h4>
+            <ul class="space-y-2">
+              <li class="flex items-start">
+                <span class="text-red-600 mr-2">•</span>
+                <span class="text-gray-700">Lipid-poor adenomas (10-30%)</span>
+              </li>
+              <li class="flex items-start">
+                <span class="text-red-600 mr-2">•</span>
+                <span class="text-gray-700">Collision tumors</span>
+              </li>
+              <li class="flex items-start">
+                <span class="text-red-600 mr-2">•</span>
+                <span class="text-gray-700">Incorrect ROI placement</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-6 p-4 bg-white rounded-lg">
+          <p class="text-gray-800">
+            <span class="font-semibold">Remember:</span> Washout analysis should always be interpreted
+            in the clinical context. Consider patient history, biochemical testing, and size criteria
+            when making management decisions.
+          </p>
+        </div>
+      </div>
+
+      <!-- References -->
+      <div class="bg-gray-50 rounded-xl p-8">
+        <h3 class="text-2xl font-bold text-gray-900 mb-6">Key References</h3>
+
+        <div class="space-y-4">
+          <div class="bg-white rounded-lg p-4">
+            <p class="font-semibold text-gray-900">ACR Appropriateness Criteria®</p>
+            <p class="text-gray-600 text-sm">Incidentally Discovered Adrenal Mass. American College of Radiology, 2020.</p>
+          </div>
+
+          <div class="bg-white rounded-lg p-4">
+            <p class="font-semibold text-gray-900">Boland GW, et al.</p>
+            <p class="text-gray-600 text-sm">
+              Characterization of adrenal masses using unenhanced CT: an analysis of the CT literature.
+              AJR Am J Roentgenol. 1998;171(1):201-204.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-lg p-4">
+            <p class="font-semibold text-gray-900">Caoili EM, et al.</p>
+            <p class="text-gray-600 text-sm">
+              Adrenal masses: characterization with combined unenhanced and delayed enhanced CT.
+              Radiology. 2002;222(3):629-633.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-lg p-4">
+            <p class="font-semibold text-gray-900">Fassnacht M, et al.</p>
+            <p class="text-gray-600 text-sm">
+              Management of adrenal incidentalomas: European Society of Endocrinology Clinical Practice Guideline.
+              Eur J Endocrinol. 2016;175(2):G1-G34.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-6 text-center">
+          <p class="text-gray-600 text-sm">
+            This calculator is based on peer-reviewed literature and professional guidelines.
+            Always consult current clinical guidelines for the most up-to-date recommendations.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

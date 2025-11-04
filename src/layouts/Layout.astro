@@ -1,0 +1,59 @@
+---
+import '../styles/global.css'
+
+export interface Props {
+	title?: string;
+	description?: string;
+}
+
+const {
+	title = 'Adrenal Washout Calculator',
+	description = 'Clinical tool for evaluating adrenal lesions using CT Hounsfield unit measurements to differentiate adenomas from other adrenal masses.'
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="description" content={description} />
+
+		<!-- SEO Meta Tags -->
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:type" content="website" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content={title} />
+		<meta name="twitter:description" content={description} />
+
+		<!-- Medical/Academic Keywords -->
+		<meta name="keywords" content="adrenal washout, CT scan, Hounsfield units, adenoma, radiology, medical calculator, APW, RPW" />
+		<meta name="author" content="Radiology AI Unit" />
+
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+
+		<!-- Fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+		<title>{title}</title>
+	</head>
+	<body class="bg-gray-50 text-gray-900 font-sans min-h-screen">
+		<slot />
+	</body>
+</html>
+
+<style>
+	html {
+		scroll-behavior: smooth;
+	}
+
+	body {
+		margin: 0;
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+	}
+</style>

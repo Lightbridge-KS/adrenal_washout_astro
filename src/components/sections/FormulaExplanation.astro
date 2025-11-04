@@ -1,0 +1,207 @@
+---
+/**
+ * Formula Explanation Section - Mathematical breakdown of APW and RPW calculations
+ */
+---
+
+<section class="py-16 lg:py-20 bg-gray-50">
+  <div class="container mx-auto px-4">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-8 text-center">
+        Understanding the Formulas
+      </h2>
+
+      <p class="text-lg text-gray-700 text-center mb-12 max-w-3xl mx-auto">
+        Washout calculations quantify how quickly contrast material leaves an adrenal lesion.
+        Adenomas typically show rapid washout due to their rich capillary network.
+      </p>
+
+      <!-- APW Formula -->
+      <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+        <div class="flex items-center mb-6">
+          <div class="bg-blue-100 text-blue-800 px-4 py-2 rounded-lg font-bold text-lg">
+            APW
+          </div>
+          <h3 class="text-2xl font-bold text-gray-900 ml-4">
+            Absolute Percentage Washout
+          </h3>
+        </div>
+
+        <div class="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg p-6 mb-6">
+          <div class="text-center">
+            <div class="inline-block bg-white rounded-lg px-8 py-6 shadow-md">
+              <div class="text-2xl font-mono text-gray-900">
+                <span class="text-gray-600">APW = </span>
+                <span class="inline-flex flex-col items-center mx-2">
+                  <span class="border-b-2 border-gray-800 px-2 pb-1">
+                    (Enhanced HU - Delayed HU)
+                  </span>
+                  <span class="px-2 pt-1">
+                    (Enhanced HU - Non-contrast HU)
+                  </span>
+                </span>
+                <span class="text-gray-600"> × 100</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <div>
+            <h4 class="font-semibold text-gray-900 mb-3">What it measures:</h4>
+            <p class="text-gray-700 mb-3">
+              APW measures the percentage of contrast that has "washed out" from the lesion,
+              normalized to the amount of enhancement above baseline (non-contrast).
+            </p>
+            <ul class="list-disc list-inside text-gray-600 space-y-1">
+              <li>Requires all three phases</li>
+              <li>Most accurate when non-contrast is available</li>
+              <li>Accounts for intrinsic lesion density</li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-semibold text-gray-900 mb-3">Interpretation:</h4>
+            <div class="bg-green-50 border border-green-200 rounded-lg p-4">
+              <p class="text-green-900 font-medium mb-2">
+                APW >60% = Benign Adenoma
+              </p>
+              <p class="text-green-800 text-sm">
+                Sensitivity: 86-88% | Specificity: 92-96%
+              </p>
+            </div>
+            <div class="bg-amber-50 border border-amber-200 rounded-lg p-4 mt-3">
+              <p class="text-amber-900 font-medium mb-2">
+                APW &lt;60% = Indeterminate
+              </p>
+              <p class="text-amber-800 text-sm">
+                Requires further evaluation or follow-up
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RPW Formula -->
+      <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+        <div class="flex items-center mb-6">
+          <div class="bg-purple-100 text-purple-800 px-4 py-2 rounded-lg font-bold text-lg">
+            RPW
+          </div>
+          <h3 class="text-2xl font-bold text-gray-900 ml-4">
+            Relative Percentage Washout
+          </h3>
+        </div>
+
+        <div class="bg-gradient-to-r from-purple-50 to-pink-50 rounded-lg p-6 mb-6">
+          <div class="text-center">
+            <div class="inline-block bg-white rounded-lg px-8 py-6 shadow-md">
+              <div class="text-2xl font-mono text-gray-900">
+                <span class="text-gray-600">RPW = </span>
+                <span class="inline-flex flex-col items-center mx-2">
+                  <span class="border-b-2 border-gray-800 px-2 pb-1">
+                    (Enhanced HU - Delayed HU)
+                  </span>
+                  <span class="px-2 pt-1">
+                    Enhanced HU
+                  </span>
+                </span>
+                <span class="text-gray-600"> × 100</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <div>
+            <h4 class="font-semibold text-gray-900 mb-3">What it measures:</h4>
+            <p class="text-gray-700 mb-3">
+              RPW measures the percentage of contrast that has washed out relative to the
+              maximum enhancement, without considering baseline density.
+            </p>
+            <ul class="list-disc list-inside text-gray-600 space-y-1">
+              <li>Can be used without non-contrast phase</li>
+              <li>Simpler calculation</li>
+              <li>Less accurate than APW</li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-semibold text-gray-900 mb-3">Interpretation:</h4>
+            <div class="bg-green-50 border border-green-200 rounded-lg p-4">
+              <p class="text-green-900 font-medium mb-2">
+                RPW >40% = Benign Adenoma
+              </p>
+              <p class="text-green-800 text-sm">
+                Sensitivity: 82-84% | Specificity: 92-93%
+              </p>
+            </div>
+            <div class="bg-amber-50 border border-amber-200 rounded-lg p-4 mt-3">
+              <p class="text-amber-900 font-medium mb-2">
+                RPW &lt;40% = Indeterminate
+              </p>
+              <p class="text-amber-800 text-sm">
+                Consider using APW if non-contrast available
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Comparison Table -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+        <div class="bg-gray-800 text-white px-8 py-4">
+          <h3 class="text-xl font-semibold">APW vs RPW Comparison</h3>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full">
+            <thead class="bg-gray-100 border-b border-gray-200">
+              <tr>
+                <th class="px-6 py-4 text-left text-sm font-semibold text-gray-900">Feature</th>
+                <th class="px-6 py-4 text-center text-sm font-semibold text-gray-900">APW</th>
+                <th class="px-6 py-4 text-center text-sm font-semibold text-gray-900">RPW</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr>
+                <td class="px-6 py-4 text-gray-700">Phases Required</td>
+                <td class="px-6 py-4 text-center">All 3 phases</td>
+                <td class="px-6 py-4 text-center">Enhanced + Delayed only</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-6 py-4 text-gray-700">Diagnostic Threshold</td>
+                <td class="px-6 py-4 text-center font-semibold text-blue-600">>60%</td>
+                <td class="px-6 py-4 text-center font-semibold text-purple-600">>40%</td>
+              </tr>
+              <tr>
+                <td class="px-6 py-4 text-gray-700">Sensitivity</td>
+                <td class="px-6 py-4 text-center">86-88%</td>
+                <td class="px-6 py-4 text-center">82-84%</td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-6 py-4 text-gray-700">Specificity</td>
+                <td class="px-6 py-4 text-center">92-96%</td>
+                <td class="px-6 py-4 text-center">92-93%</td>
+              </tr>
+              <tr>
+                <td class="px-6 py-4 text-gray-700">Preferred When</td>
+                <td class="px-6 py-4 text-center">Non-contrast available</td>
+                <td class="px-6 py-4 text-center">No non-contrast phase</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Important Note -->
+      <div class="mt-8 bg-blue-50 border border-blue-200 rounded-lg p-6">
+        <h4 class="font-semibold text-blue-900 mb-2">Clinical Pearl</h4>
+        <p class="text-blue-800">
+          When both APW and RPW are concordant (both positive or both negative), the diagnosis
+          is more reliable. Discordant results may occur in lipid-poor adenomas and warrant
+          careful clinical correlation or additional imaging.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

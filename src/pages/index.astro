@@ -1,0 +1,65 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/sections/Hero.astro';
+import ClinicalBackground from '../components/sections/ClinicalBackground.astro';
+import FormulaExplanation from '../components/sections/FormulaExplanation.astro';
+import ClinicalGuidelines from '../components/sections/ClinicalGuidelines.astro';
+import WashoutCalculator from '../components/calculator/WashoutCalculator.tsx';
+---
+
+<Layout>
+	<!-- Hero Section -->
+	<Hero />
+
+	<!-- Main Content Area -->
+	<div class="relative">
+		<!-- Desktop Layout: Calculator sidebar + scrollable content -->
+		<div class="container mx-auto px-4 py-8 lg:py-12">
+			<div class="lg:grid lg:grid-cols-12 lg:gap-8">
+				<!-- Main Content (Left side on desktop) -->
+				<div class="lg:col-span-7 xl:col-span-8">
+					<!-- Mobile Calculator (shown only on mobile) -->
+					<div class="lg:hidden mb-8">
+						<WashoutCalculator client:load />
+					</div>
+
+					<!-- Clinical Background -->
+					<div id="background">
+						<ClinicalBackground />
+					</div>
+
+					<!-- Formula Explanation -->
+					<div id="formulas">
+						<FormulaExplanation />
+					</div>
+
+					<!-- Clinical Guidelines -->
+					<div id="guidelines">
+						<ClinicalGuidelines />
+					</div>
+				</div>
+
+				<!-- Desktop Calculator Sidebar (Right side, sticky) -->
+				<div class="hidden lg:block lg:col-span-5 xl:col-span-4">
+					<WashoutCalculator client:load sticky={true} />
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Footer -->
+	<footer class="bg-gray-800 text-white py-8 mt-16">
+		<div class="container mx-auto px-4 text-center">
+			<p class="text-gray-400 mb-2">
+				Adrenal Washout Calculator - A Clinical Decision Support Tool
+			</p>
+			<p class="text-sm text-gray-500">
+				© 2024 Radiology AI Unit. For educational and clinical use.
+			</p>
+			<p class="text-xs text-gray-600 mt-4">
+				This calculator is intended for use by healthcare professionals. Results should be
+				interpreted in the appropriate clinical context.
+			</p>
+		</div>
+	</footer>
+</Layout>
